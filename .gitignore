@@ -1,0 +1,5 @@
+figures/figure_data.pkl
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
