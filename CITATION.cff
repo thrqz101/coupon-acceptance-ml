@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and cite the original dataset (Wang et al., 2017)."
+title: "Right Coupon, Right Person, Right Moment: What Drives Acceptance of In-Car Food & Drink Coupons?"
+type: software
+authors:
+  - alias: thrqz101
+repository-code: "https://github.com/thrqz101/coupon-acceptance-ml"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-11
+references:
+  - type: article
+    title: "A Bayesian Framework for Learning Rule Sets for Interpretable Classification"
+    authors:
+      - family-names: Wang
+        given-names: Tong
+      - family-names: Rudin
+        given-names: Cynthia
+      - family-names: Doshi-Velez
+        given-names: Finale
+      - family-names: Liu
+        given-names: Yimin
+      - family-names: Klampfl
+        given-names: Erica
+      - family-names: MacNeille
+        given-names: Perry
+    journal: "Journal of Machine Learning Research"
+    volume: 18
+    issue: 70
+    year: 2017

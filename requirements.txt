@@ -1,3 +1,4 @@
+# Runtime dependencies (same as pyproject.toml). For notebooks and tests: pip install -e ".[dev]"
 numpy>=2.0
 pandas>=2.2
 scikit-learn>=1.5

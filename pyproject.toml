@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coupon_acceptance"
+version = "1.0.0"
+description = "Which situations make drivers accept pushed food & drink coupons? Interpretable ML with person-grouped validation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "statsmodels>=0.14",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter>=1.0", "nbconvert>=7", "ipykernel>=6"]
+
+[tool.setuptools.packages.find]
+include = ["coupon_acceptance*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
